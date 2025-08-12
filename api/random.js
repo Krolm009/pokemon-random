@@ -1,4 +1,4 @@
-export default async function handler(req, res) {
+module.exports = async function handler(req, res) {
   try {
     const randomId = Math.floor(Math.random() * 1025) + 1;
     const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${randomId}`);
